@@ -43,6 +43,9 @@ They answer: "When I have a choice between two approaches, which one will hurt l
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
+> The overview below is a quick recap. For deep, layered explanations of each principle (with runnable C++, diagrams, and exercises) see the dedicated SOLID notes:
+> [SRP](../SOLID/01_Single_Responsibility.md) · [OCP](../SOLID/02_Open_Closed.md) · [LSP](../SOLID/03_Liskov_Substitution.md) · [ISP](../SOLID/04_Interface_Segregation.md) · [DIP](../SOLID/05_Dependency_Inversion.md) · [SOLID overview](../SOLID/README.md)
+
 ---
 
 ## 2. Single Responsibility Principle (SRP)
@@ -134,6 +137,8 @@ protected:
 public:
     virtual void setWidth(int w) { width = w; }
     virtual void setHeight(int h) { height = h; }
+    int getWidth() const { return width; }
+    int getHeight() const { return height; }
     int area() const { return width * height; }
 };
 

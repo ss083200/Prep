@@ -61,6 +61,7 @@ flowchart TD
     CO --> TC[Type Casting & RTTI]
     POLY --> TC
 ```
+**Reading the diagram.** This is a **prerequisite graph** — an arrow `A --> B` means “learn A before B.” `Classes & Objects` is the root everything grows from. Follow the main trunk `CO → EN → INH → POLY`: each concept genuinely depends on the ones feeding into it (you can't understand polymorphism without inheritance, which needs encapsulation and classes first). Where a node has **two incoming arrows** (e.g. `INH` needs both `CO` and `EN`; `DP` needs both `ABS` and `ASSOC`), make sure you've covered *both* parents first. Branches that hang off `CO` directly (Operator Overloading, Memory Management) can be learned in parallel once you have the basics. Read it as your study order, not a class hierarchy.
 
 **Start with:** Classes & Objects → Encapsulation → Inheritance → Polymorphism → Abstraction
 **Then explore:** VTable internals, Association/Composition, Memory Management, Design Principles
@@ -101,4 +102,4 @@ In Low-Level Design interviews, OOP is the LANGUAGE you use to express your desi
 5. **Protect invariants** → Encapsulation (private data + public methods)
 6. **Apply principles** → SOLID, DRY, Composition over Inheritance
 
-These notes give you the foundation. See `../SOLID/` for SOLID principles and `../Design Patterns/` for pattern implementations.
+These notes give you the foundation. See [SOLID principles](../SOLID/README.md) for the SOLID principles and [Design Patterns](../Design%20Patterns/README.md) for pattern implementations (Creational, Structural, Behavioral).
